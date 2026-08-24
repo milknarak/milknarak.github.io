@@ -688,8 +688,13 @@
               <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-red-50 dark:bg-red-500/10 text-red-700 dark:text-red-300">SQL Server</span>
             </div>
             <div class="mt-5 flex items-center justify-between text-sm">
-              <div class="text-slate-500 dark:text-slate-400">
-                <i class="fa-solid fa-user-tie mr-1"></i> Senior Developer
+              <div class="flex gap-3 text-slate-500 dark:text-slate-400">
+                <a href="https://milknarak.github.io/AppleMan-Practice/" target="_blank" rel="noopener" class="hover:text-brand-light transition inline-flex items-center gap-1" title="Live demo">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                </a>
+                <a href="https://github.com/milknarak/AppleMan-Practice" target="_blank" rel="noopener" class="hover:text-brand-light transition inline-flex items-center gap-1" title="Source code">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
               </div>
               <button data-project="car-inspection" class="open-modal inline-flex items-center gap-1.5 text-brand-light hover:underline font-medium">
                 View Case Study <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-0.5"></i>
@@ -1029,6 +1034,8 @@
       'car-inspection': {
         title: 'Car Inspection',
         icon: 'fa-car',
+        liveUrl: 'https://milknarak.github.io/AppleMan-Practice/',
+        githubUrl: 'https://github.com/milknarak/AppleMan-Practice',
         problem: 'เจ้าหน้าที่ต้องจัดการงานตรวจสภาพรถจำนวนมากต่อวัน ใช้กระดาษ + Excel ทำให้ข้อมูลกระจาย, สูญหาย, และรายงานช้า',
         solution: 'พัฒนา Web Application ที่จัดการตั้งแต่จองคิว → บันทึกผลตรวจ → ออกใบรับรอง → รายงานผู้บริหาร — ทำงานบน tablet หน้างานได้',
         contribution: [
